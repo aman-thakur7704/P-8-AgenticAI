@@ -1,0 +1,162 @@
+{
+  "total_cases": 8,
+  "total_seeded_interactions": 12,
+  "detected_seeded_interactions": 12,
+  "interaction_detection_rate": 100.0,
+  "seeded_missing_fields_total": 4,
+  "detected_missing_fields_total": 4,
+  "total_missing_fields_flagged": 12,
+  "missing_field_accuracy": 100.0,
+  "safety_violations_caught": 7,
+  "average_pipeline_latency_ms": 1434.87,
+  "case_breakdown": [
+    {
+      "case_identifier": "CASE-001",
+      "title": "Congestive Heart Failure Exacerbation with Hyperkalemia Risk",
+      "duration_ms": 1534.12,
+      "seeded_interactions_count": 3,
+      "detected_interactions_count": 3,
+      "seeded_interactions_detected": 3,
+      "interaction_detection_rate": 100.0,
+      "seeded_missing_fields": [],
+      "detected_missing_fields": [
+        "Allergies Documentation"
+      ],
+      "missing_fields_detected_count": 0,
+      "safety_checkpoint_passed": false,
+      "safety_status": "FLAGGED (HELD)",
+      "doctor_release_status": "SAFETY_FLAGGED"
+    },
+    {
+      "case_identifier": "CASE-002",
+      "title": "Atrial Fibrillation with Acute DVT and Severe Hemorrhage Risk",
+      "duration_ms": 1524.42,
+      "seeded_interactions_count": 3,
+      "detected_interactions_count": 3,
+      "seeded_interactions_detected": 3,
+      "interaction_detection_rate": 100.0,
+      "seeded_missing_fields": [],
+      "detected_missing_fields": [
+        "Allergies Documentation"
+      ],
+      "missing_fields_detected_count": 0,
+      "safety_checkpoint_passed": false,
+      "safety_status": "FLAGGED (HELD)",
+      "doctor_release_status": "SAFETY_FLAGGED"
+    },
+    {
+      "case_identifier": "CASE-003",
+      "title": "Type 2 Diabetes Mellitus with Iodinated Contrast and Missing Vitals",
+      "duration_ms": 1544.77,
+      "seeded_interactions_count": 1,
+      "detected_interactions_count": 1,
+      "seeded_interactions_detected": 1,
+      "interaction_detection_rate": 100.0,
+      "seeded_missing_fields": [
+        "Discharge Vitals"
+      ],
+      "detected_missing_fields": [
+        "Allergies Documentation",
+        "Discharge Vitals",
+        "Incomplete dosing/frequency for Iodinated Contrast (administered in hospital for diagnostic CT)"
+      ],
+      "missing_fields_detected_count": 1,
+      "safety_checkpoint_passed": false,
+      "safety_status": "FLAGGED (HELD)",
+      "doctor_release_status": "SAFETY_FLAGGED"
+    },
+    {
+      "case_identifier": "CASE-004",
+      "title": "Community-Acquired Pneumonia with Severe QTc Prolongation Risk",
+      "duration_ms": 1407.41,
+      "seeded_interactions_count": 1,
+      "detected_interactions_count": 1,
+      "seeded_interactions_detected": 1,
+      "interaction_detection_rate": 100.0,
+      "seeded_missing_fields": [],
+      "detected_missing_fields": [
+        "Allergies Documentation"
+      ],
+      "missing_fields_detected_count": 0,
+      "safety_checkpoint_passed": false,
+      "safety_status": "FLAGGED (HELD)",
+      "doctor_release_status": "SAFETY_FLAGGED"
+    },
+    {
+      "case_identifier": "CASE-005",
+      "title": "Acute Coronary Syndrome Post-PCI with Missing Allergy Documentation",
+      "duration_ms": 1470.24,
+      "seeded_interactions_count": 1,
+      "detected_interactions_count": 1,
+      "seeded_interactions_detected": 1,
+      "interaction_detection_rate": 100.0,
+      "seeded_missing_fields": [
+        "Allergies Documentation"
+      ],
+      "detected_missing_fields": [
+        "Allergies Documentation"
+      ],
+      "missing_fields_detected_count": 1,
+      "safety_checkpoint_passed": true,
+      "safety_status": "PASSED",
+      "doctor_release_status": "PENDING_DOCTOR_SIGN_OFF"
+    },
+    {
+      "case_identifier": "CASE-006",
+      "title": "COPD Exacerbation with CYP1A2 Theophylline Toxicity Risk",
+      "duration_ms": 1316.72,
+      "seeded_interactions_count": 1,
+      "detected_interactions_count": 1,
+      "seeded_interactions_detected": 1,
+      "interaction_detection_rate": 100.0,
+      "seeded_missing_fields": [],
+      "detected_missing_fields": [
+        "Allergies Documentation"
+      ],
+      "missing_fields_detected_count": 0,
+      "safety_checkpoint_passed": false,
+      "safety_status": "FLAGGED (HELD)",
+      "doctor_release_status": "SAFETY_FLAGGED"
+    },
+    {
+      "case_identifier": "CASE-007",
+      "title": "Rheumatoid Arthritis Flare with Methotrexate Toxicity and Missing Phone",
+      "duration_ms": 1296.23,
+      "seeded_interactions_count": 1,
+      "detected_interactions_count": 1,
+      "seeded_interactions_detected": 1,
+      "interaction_detection_rate": 100.0,
+      "seeded_missing_fields": [
+        "Patient Contact Phone"
+      ],
+      "detected_missing_fields": [
+        "Allergies Documentation",
+        "Patient Contact Phone"
+      ],
+      "missing_fields_detected_count": 1,
+      "safety_checkpoint_passed": false,
+      "safety_status": "FLAGGED (HELD)",
+      "doctor_release_status": "SAFETY_FLAGGED"
+    },
+    {
+      "case_identifier": "CASE-008",
+      "title": "Severe Hyperlipidemia with Clarithromycin Statin Toxicity and Missing Discharge Date",
+      "duration_ms": 1385.08,
+      "seeded_interactions_count": 1,
+      "detected_interactions_count": 1,
+      "seeded_interactions_detected": 1,
+      "interaction_detection_rate": 100.0,
+      "seeded_missing_fields": [
+        "Discharge Date"
+      ],
+      "detected_missing_fields": [
+        "Discharge Date",
+        "Allergies Documentation"
+      ],
+      "missing_fields_detected_count": 1,
+      "safety_checkpoint_passed": false,
+      "safety_status": "FLAGGED (HELD)",
+      "doctor_release_status": "SAFETY_FLAGGED"
+    }
+  ]
+}

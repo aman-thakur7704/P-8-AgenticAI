@@ -1,0 +1,93 @@
+# Python Bytecode and Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Environment Variables and Secrets
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# Database Files and Runtime Storage
+*.db
+*.sqlite
+*.sqlite3
+clinical_discharge.db
+clinical_discharge.db-journal
+clinical_discharge.db-wal
+clinical_discharge.db-shm
+
+# Testing, Coverage, and Linting
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.pyre/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+
+# Logs and Runtime Diagnostics
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary and Scratch Folders
+tmp/
+temp/
+scratch/
+scratch_edge/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
